@@ -21,7 +21,7 @@ Tre pilastri:
 2. Automazione cognitiva — AI agent che non solo elaborano, ma decidono e agiscono, sempre entro confini e controlli.
 3. Architetture modulari — sistemi composti da componenti intercambiabili e scalabili.
 
-Percorso: dalle origini su Linux, Docker e infrastrutture, allo sviluppo con Python e Node.js e integrazioni enterprise, fino all'era dell'AI con LLM, n8n, LangChain e agenti autonomi.
+Percorso: dopo il diploma di perito informatico ha lavorato in Ticino nella logistica e nelle videoispezioni. Nel 2017 entra in Jamain come project manager junior. Dal {{ site.development_since }} sviluppa in Jamain integrazioni e automazioni per il settore energia.
 
 ---
 

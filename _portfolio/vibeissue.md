@@ -23,6 +23,8 @@ Il progetto nasce da un'esigenza quotidiana nel **vibe coding**: con LLM e itera
 
 È un **estratto generalizzato** del sistema di tracking usato in [Qwibo](https://github.com/qwibo/qwibo): stessa architettura (CLI eseguibile, token configurabile, import manifest con Legacy ID, istruzioni multi-piattaforma), senza label e template specifici del prodotto audio. Pubblicato inizialmente come *issuebeam*, rinominato in **Vibeissue** per evitare collisione di marca con un prodotto commerciale non correlato.
 
+Il [rilascio 0.1.0 su PyPI](https://pypi.org/project/vibeissue/0.1.0/) documenta il pacchetto con licenza MIT, Python 3.10 o successivo e supporto per Windows, macOS e Linux. Le segnalazioni e il loro stato sono consultabili nel [tracker pubblico](https://github.com/vibeissue/vibeissue/issues).
+
 ---
 
 ## Il Problema: Perché la Chat Non Basta

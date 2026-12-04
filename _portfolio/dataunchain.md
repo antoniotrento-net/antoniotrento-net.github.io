@@ -17,6 +17,8 @@ tags: [AI, Python, Docker, FastAPI, Ollama, Qwen, VLM, On-Premise, Data Extracti
 
 > *"Il problema non era la tecnologia — era convincere l'AI a leggere fatture in italiano con timbri, rotazioni e qualità da scanner da ufficio. Ci ho messo tre mesi a costruire una pipeline che lo fa in 32 secondi."*
 
+Questa scheda racconta il prototipo locale e il suo benchmark su documenti sintetici. Il prodotto attuale parte da DDT e packing list, con revisione prima dell'esportazione. Il [sito di DataUnchain](https://dataunchain.com/) descrive il flusso disponibile oggi.
+
 **DataUnchain** è un'AI Appliance per l'automazione del data entry documentale: trasforma PDF, immagini e scansioni in JSON strutturato e li inserisce direttamente nel gestionale ERP aziendale, senza cloud e senza condividere dati con terzi.
 
 Il progetto nasce dall'osservazione diretta di un problema che affligge migliaia di uffici amministrativi italiani: il data entry manuale. Un impiegato amministrativo trascorre in media 2-3 ore al giorno ad aprire documenti — fatture di acquisto, DDT, ordini, buste paga — e a copiare i valori nel gestionale uno per uno. È un lavoro ripetitivo, soggetto a errori, impossibile da delegare completamente senza rischiare inserimenti errati nel sistema contabile. Moltiplicato per decine o centinaia di fornitori diversi, ciascuno con il proprio layout di documento, il problema scala in modo non lineare.

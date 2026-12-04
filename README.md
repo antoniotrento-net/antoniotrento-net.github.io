@@ -5,10 +5,10 @@
 Sito: **[https://antoniotrento.net](https://antoniotrento.net)**  
 Biografia: [https://antoniotrento.net/biografia/](https://antoniotrento.net/biografia/)  
 Portfolio: [https://antoniotrento.net/portfolio/](https://antoniotrento.net/portfolio/)  
-Blog: [https://antoniotrento.net/blog/](https://antoniotrento.net/blog/)  
+Blog: [https://blog.antoniotrento.net/it/](https://blog.antoniotrento.net/it/)<br>
 Contatti: [info@antoniotrento.net](mailto:info@antoniotrento.net)
 
-Non vendo “un’app”. Progetto **ecosistemi digitali sovrani**: infrastruttura, dati e agenti AI che restano tuoi, scalano con il business e non ti legano a un vendor. Dal 2013 trasformo processi complicati in flussi automatici. Il codice è lo strumento. Il risultato è autonomia.
+Progetto infrastrutture, integrazioni di dati e agenti AI. Dal 2024 sviluppo integrazioni e automazioni per il settore energia.
 
 > *La tecnologia deve essere un acceleratore, non un freno.*
 
@@ -48,7 +48,7 @@ Sotto: **DevOps** (Docker, CI/CD, deploy ripetibili), **backend** (Python, Node.
 
 ## Percorso
 
-Tutto è partito da **Linux** e dai container **Docker**: l’infrastruttura come codice, la macchina come qualcosa che si descrive e si ricostruisce. Poi lo **sviluppo**: Python, Node.js, API, applicazioni web, il mestiere vero dell’integrazione tra sistemi eterogenei. Oggi è l’**era dell’AI**: modelli linguistici e agenti dentro i processi aziendali, con n8n e LangChain, automazione che ragiona invece di solo ripetere.
+Dopo il diploma di perito informatico ho lavorato sul campo in Ticino, tra logistica e videoispezioni. Nel 2017 sono entrato in Jamain come project manager junior. Dal 2024 sviluppo integrazioni e automazioni per il settore energia con Python, Salesforce e agenti AI.
 
 Non è una conversione di moda. È la stessa ossessione — sistemi che tengono, dati che non fuggono, lavoro che non si perde in click — applicata a un pezzo nuovo dello stack.
 
@@ -74,7 +74,7 @@ Una selezione. Il catalogo vivo è su **[antoniotrento.net/portfolio](https://an
 | --- | --- | --- |
 | **Cloudetta** | Ecosistema open-source sovrano per PMI: ERP, marketing, BI e collaborazione in uno stack Docker. | [Portfolio](https://antoniotrento.net/portfolio/cloudetta/) |
 | **KineticMCP** | Sistema operativo AI self-hosted per Salesforce: da database a sistema d’azione, su MCP, Docker e Python. | [Portfolio](https://antoniotrento.net/portfolio/kineticmcp/) |
-| **DataUnchain** | Estrazione dati da fatture, DDT, contratti e buste paga con AI vision **offline**. | [Portfolio](https://antoniotrento.net/portfolio/dataunchain/) |
+| **DataUnchain** | Estrazione dati da DDT e packing list, con revisione prima dell'esportazione. Il caso di studio documenta anche il benchmark del prototipo locale. | [Portfolio](https://antoniotrento.net/portfolio/dataunchain/) |
 | **SP500 AI Bubble Monitor** | Monitor di fragilità vs innesco sul mercato USA in regime di bolla AI: misura la molla, non indovina il crollo. | [Portfolio](https://antoniotrento.net/portfolio/sp500-ai-bubble-monitor/) |
 | **Inbox Brain** | Motore open-source che legge la posta via IMAP, la classifica con AI e la rende interrogabile via API e SQL. | [Portfolio](https://antoniotrento.net/portfolio/inbox-brain/) |
 | **Zirelia** | Agente che da un YAML diventa un virtual influencer autonomo su X/Twitter. | [Portfolio](https://antoniotrento.net/portfolio/zirelia/) |
@@ -86,6 +86,10 @@ Una selezione. Il catalogo vivo è su **[antoniotrento.net/portfolio](https://an
 | **Audely** | Assistente vocale AI per prenotazioni e FAQ. | [Portfolio](https://antoniotrento.net/portfolio/audely/) |
 
 Altri lavori su integrazione Salesforce, reverse engineering Oracle, generazione editoriale, analisi video e churn predittivo sono nello stesso [portfolio](https://antoniotrento.net/portfolio/).
+
+## Archivio articoli
+
+L'[inventario degli URL legacy](_docs/archivio-legacy-inventario.csv) riporta i permalink effettivi, i riferimenti interni rilevati nell'HTML generato e le possibili destinazioni da verificare. I campi di Search Console si compilano dall'export delle pagine e dei link esterni prima di decidere le migrazioni e le rimozioni.
 
 ---
 
@@ -120,7 +124,7 @@ Se hai un’infrastruttura da far crescere, un flusso da automatizzare o un agen
 
 He designs sovereign digital ecosystems: Linux and Docker infrastructure, system integration (ERP, CRM, Salesforce, APIs), workflow automation, and LLM agents that act inside real business processes rather than stopping at chat. The point is data sovereignty — self-hosted platforms, no vendor lock-in, AI as part of the stack.
 
-Since 2013 he has turned messy operations into automated flows. Work spans DevOps, Python/Node backends, PostgreSQL, n8n, LangChain, RAG and production agents. Selected projects include [Cloudetta](https://antoniotrento.net/portfolio/cloudetta/) (open-source SME stack), [KineticMCP](https://antoniotrento.net/portfolio/kineticmcp/) (AI action layer on Salesforce), [DataUnchain](https://antoniotrento.net/portfolio/dataunchain/) (offline document extraction), and [SP500 AI Bubble Monitor](https://antoniotrento.net/portfolio/sp500-ai-bubble-monitor/).
+Since 2024 he has developed integrations and automations for the energy sector. Selected projects include [Cloudetta](https://antoniotrento.net/portfolio/cloudetta/) (open-source SME stack), [KineticMCP](https://antoniotrento.net/portfolio/kineticmcp/) (AI agent integration with Salesforce), [DataUnchain](https://antoniotrento.net/portfolio/dataunchain/) (document extraction and review), and [SP500 AI Bubble Monitor](https://antoniotrento.net/portfolio/sp500-ai-bubble-monitor/).
 
 Full bio: [https://antoniotrento.net/biografia/](https://antoniotrento.net/biografia/)  
 Portfolio: [https://antoniotrento.net/portfolio/](https://antoniotrento.net/portfolio/)  

@@ -1,6 +1,6 @@
 ---
 layout: portfolio
-title: "KineticMCP: Building the first AI Operating System for Salesforce"
+title: "KineticMCP – Integrazione tra agenti AI e Salesforce"
 date: 2025-12-29
 description: "Server MCP self-hosted per collegare agenti AI a Salesforce e orchestrare flussi di lavoro con Python e Docker."
 image: "/assets/images/portfolio/kineticmcp/kineticmcp.jpg"
@@ -34,9 +34,7 @@ L'architettura di KineticMCP si fonda su tre pilastri che lavorano in loop conti
 
 ## 🛠️ Deep Dive Tecnologico: Model Context Protocol (MCP)
 
-KineticMCP è una delle prime implementazioni enterprise-grade dello standard **MCP (Model Context Protocol)**. 
-
-Invece di costruire integrazioni custom per ogni modello AI, KineticMCP agisce come un **Server MCP Univerale**. Espone lo schema di Salesforce (oggetti standard, custom object, metadati) come un set di risorse e strumenti standardizzati.
+KineticMCP usa **MCP (Model Context Protocol)** come interfaccia tra l'agente e Salesforce. Il progetto espone gli oggetti e i metadati Salesforce come risorse e strumenti. Il codice pubblico di [Kinetic Core](https://github.com/KineticMCP/kinetic-core) documenta il componente Python per autenticazione, operazioni sui record e integrazioni.
 
 ### Perché MCP cambia tutto?
 Prima di MCP, integrare un Agente con Salesforce richiedeva di scrivere, ad esempio, una function calling specifica per "Creare un Lead" e una per "Aggiornare un Caso". Se aggiungevi un campo custom su Salesforce, dovevi riscrivere il codice dell'agente.
@@ -79,7 +77,7 @@ KineticMCP è distribuito come container **Docker**.
 
 ---
 
-## 🚑 Casi d'Uso Reali: Dalla Teoria all'Automazione
+## Due scenari illustrativi
 
 La potenza di questo sistema si vede quando affrontiamo processi che richiedono **giudizio**, non solo calcolo.
 
@@ -92,7 +90,7 @@ La potenza di questo sistema si vede quando affrontiamo processi che richiedono 
 3.  Esegue il routing:
     - Se Critico: Posta immediatamente su Slack channel #dev-ops e chiama l'API PagerDuty.
     - Se Basso: Assegna alla coda standard e invia una risposta empatica automatica.
-4.  **Risultato**: Riduzione del tempo di prima risposta (MTTR) per incidenti critici del 70%.
+4.  **Verifica**: Confronta il tempo tra l'apertura del ticket e la prima presa in carico, insieme al numero di classificazioni corrette dagli operatori.
 
 ### Scenario B: Strategic Churn Analysis
 *Il Problema:* Il Sales Director chiede: "Perché stiamo perdendo clienti nel settore Automotive?". Il CRM dice solo "Closed Lost". Le motivazioni vere sono sepolte in note non strutturate.
@@ -101,7 +99,7 @@ La potenza di questo sistema si vede quando affrontiamo processi che richiedono 
 1.  L'Agente interroga tutte le Opportunity perse nel settore Automotive negli ultimi 6 mesi.
 2.  Scarica e legge le note e le email scambiate.
 3.  Clusterizza le motivazioni ricorrenti.
-4.  Genera un report: *"Il 60% dei deal è perso perché manca l'integrazione SAP, che i competitor offrono."*
+4.  Genera un report con le ragioni ricorrenti e i riferimenti alle opportunità da esaminare.
 5.  Crea un Task per il Product Management: "Valutare roadmap integrazione SAP".
 6.  **Risultato**: Trasforma "dati morti" in "strategia di prodotto".
 

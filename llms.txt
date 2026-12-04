@@ -14,7 +14,7 @@ Ultimo aggiornamento: {{ site.time | date: "%Y-%m-%d" }} · Sito: {{ site.url }}
 ## Pagine principali
 
 - [Homepage]({{ '/' | absolute_url }}): panoramica di servizi, portfolio e filosofia
-- [Biografia]({{ '/biografia/' | absolute_url }}): background professionale, dal percorso Linux/Docker fino a LLM e AI agent
+- [Biografia]({{ '/biografia/' | absolute_url }}): percorso dal lavoro sul campo in Ticino allo sviluppo di integrazioni per il settore energia
 - [Portfolio]({{ '/portfolio/' | absolute_url }}): tutti i progetti realizzati (AI agent, tool open source, appliance)
 - [Contatti]({{ '/contatti/' | absolute_url }}): form di contatto e canali
 - [Blog](https://blog.antoniotrento.net/): guide tecniche su integrazione sistemi, stack AI self-hosted e automazione per PMI — indice per AI: https://blog.antoniotrento.net/llms.txt
