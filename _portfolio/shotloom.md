@@ -106,7 +106,7 @@ Scarichi master e/o verticali per le piattaforme scelte. I file restano nei volu
 - Runtime **Docker Compose** (dev e VPS self-hosted)
 - Dashboard browser + API FastAPI + worker
 - Landing bilingue EN/IT: [shotloom.github.io](https://shotloom.github.io){: rel="nofollow" target="_blank"}
-- Codice aperto su [GitHub](https://github.com/Shotloom/Shotloom){: rel="nofollow" target="_blank"}
+- Repository pubblico su [GitHub](https://github.com/Shotloom/Shotloom){: rel="nofollow" target="_blank"} e [33 issue chiuse](https://github.com/Shotloom/Shotloom/issues?q=is%3Aissue+is%3Aclosed) al 4 dicembre 2026.
 - Licenza **in definizione** (early access mentre il prodotto matura)
 
 ### Roadmap (già tracciata)

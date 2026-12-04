@@ -177,6 +177,8 @@ La sfida interessante non è solo "far girare un modello ASR" — è portarlo su
 
 💻 **Codice sorgente:** [github.com/qwibo/qwibo](https://github.com/qwibo/qwibo){: rel="nofollow" target="_blank"}
 
+Al 4 dicembre 2026 il tracker pubblico conta [18 issue chiuse](https://github.com/qwibo/qwibo/issues?q=is%3Aissue+is%3Aclosed). La prima [release pubblica è la v0.1.0-alpha.1](https://github.com/qwibo/qwibo/releases/tag/v0.1.0-alpha.1).
+
 🐳 **Docker self-hosted:** [github.com/qwibo/qwibo-docker](https://github.com/qwibo/qwibo-docker){: rel="nofollow" target="_blank"}
 
 📩 **Vuoi trascrivere i tuoi file in locale?** [Contattami](mailto:info@antoniotrento.net)

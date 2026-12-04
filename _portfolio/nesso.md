@@ -8,7 +8,7 @@ image: "/assets/images/portfolio/nesso/nesso.jpg"
 image-header: "/assets/images/portfolio/nesso/nesso.jpg"
 image-paint: "/assets/images/portfolio/nesso/nesso.jpg"
 og_image: "og/nesso.jpg"
-tags: [EspoCRM, Integrazione, Python, Docker, API, Jekyll, Open Source]
+tags: [EspoCRM, Integrazione, Python, Docker, API, Jekyll]
 ---
 
 **Nesso è uno strumento di integrazione che automatizza il trasferimento dei dati tra EspoCRM, gestionali, siti web e file aziendali.** Dall’interfaccia si configurano le sorgenti, si associano i campi e si verificano le modifiche prima di applicarle al CRM.
@@ -19,6 +19,7 @@ Il progetto comprende il motore Python, l’interfaccia di configurazione, l’a
 
 - **Sito del prodotto:** [scopri Nesso](https://nessocrm.github.io/it/).
 - **Codice e istruzioni:** [repository Nesso su GitHub](https://github.com/nessocrm/nessocrm).
+- **Sviluppo:** [67 issue chiuse nel tracker pubblico](https://github.com/nessocrm/nessocrm/issues?q=is%3Aissue+is%3Aclosed) al 4 dicembre 2026.
 - **Ambito:** integrazione dei dati, automazione dei processi e progettazione di prodotto.
 
 ---

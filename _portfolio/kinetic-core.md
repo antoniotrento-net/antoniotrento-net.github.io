@@ -199,3 +199,5 @@ In un contesto reale, questo toolkit permette di:
 > Se vuoi approfondire l’implementazione interna dei moduli (`auth`, `core`, `mapping`, `pipeline`, `logging`), puoi esplorare il codice sorgente direttamente su GitHub.
 >
 > **[Esplora il progetto su GitHub](https://github.com/KineticMCP/kinetic-core)**
+
+Al 4 dicembre 2026 il progetto MIT conta [5 release pubbliche, fino alla v2.1.1](https://github.com/KineticMCP/kinetic-core/releases).

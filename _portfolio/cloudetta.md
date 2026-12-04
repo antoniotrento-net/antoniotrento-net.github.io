@@ -205,6 +205,7 @@ Per le aziende che desiderano adottare Cloudetta, offro:
 ## 🔗 Risorse
 
 * **Repository GitHub:** [github.com/cloudetta/cloudetta](https://github.com/cloudetta/cloudetta)
+* **Versioni pubblicate:** [3 release, fino alla v0.3.0](https://github.com/cloudetta/cloudetta/releases), al 4 dicembre 2026.
 * **Documentazione:** disponibile nel pacchetto `/docs`
 * **Licenza:** MIT © 2025 Antonio Trento
 * **Sito ufficiale:** [https://antoniotrento.net](https://antoniotrento.net)

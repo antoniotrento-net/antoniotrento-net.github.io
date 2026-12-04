@@ -2,7 +2,7 @@
 layout: portfolio
 title: "DataUnchain – AI Privata per l'Estrazione Dati Aziendali"
 date: 2026-03-12
-description: "Estrazione locale di dati da DDT, fatture e altri documenti aziendali. Benchmark: 95,5% di accuratezza su 219 documenti sintetici."
+description: "Estrazione dati da documenti. Benchmark locale: 95,5% sui 206 documenti elaborati con successo, su 219 documenti sintetici testati."
 software:
   name: DataUnchain
   category: BusinessApplication
@@ -171,6 +171,8 @@ Un aspetto non banale: i modelli americani hanno tendenza a interpretare "1.234,
 
 Il benchmark è stato costruito per testare le condizioni reali, non quelle ottimali. Il corpus di 219 documenti è stato generato sinteticamente con un seed fisso (per garantire la riproducibilità) ma con una distribuzione realistica di tipologie e con degradazione controllata che replica le condizioni dei documenti reali.
 
+Il 95,5% di accuratezza aggregata riguarda i 206 documenti elaborati con successo. I 13 estratti conto che il backend non è riuscito a elaborare sono entrati in coda di revisione e sono fuori dal calcolo dell’accuratezza.
+
 ### Hardware del test
 
 | Componente | Specifiche |
@@ -292,7 +294,7 @@ La separazione in profili permette di deployare solo i canali necessari, riducen
 
 | Soluzione | Privacy | Costo/doc | Accuratezza | Setup |
 |---|---|---|---|---|
-| **DataUnchain** | 100% on-premise | $0.002 | 95.5% | Docker Compose |
+| **Prototipo DataUnchain** | 100% on-premise | ~$0.004 per input nel test | 95,5% sui 206 elaborati | Docker Compose |
 | Amazon Textract | Cloud AWS | $0.015 | ~95% | API key |
 | Azure Document Intelligence | Cloud Microsoft | $0.010 | ~95% | API key |
 | Google Document AI | Cloud Google | $0.010 | ~94% | API key |
@@ -300,7 +302,7 @@ La separazione in profili permette di deployare solo i canali necessari, riducen
 
 *L'OCR tradizionale con template raggiunge alta accuratezza sui documenti configurati, ma crolla su documenti fuori template e su scansioni degradate.
 
-Il posizionamento di DataUnchain è preciso: stessa classe di accuratezza dei servizi cloud enterprise, a un quinto del costo per documento, senza trasferire i dati. Per aziende con vincoli di privacy reali — studi legali, aziende farmaceutiche, strutture sanitarie, aziende con NDA stretti sui dati contabili — questa non è un'ottimizzazione di costo, è un requisito non negoziabile.
+Il costo del prototipo è stimato a partire da circa 0,80 dollari per 219 input nel run documentato. Le altre righe sono riferimenti indicativi. Un confronto di accuratezza richiederebbe gli stessi documenti, gli stessi campi e gli stessi criteri di valutazione per ogni motore.
 
 ---
 
