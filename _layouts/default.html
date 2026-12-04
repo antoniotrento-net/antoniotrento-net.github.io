@@ -3,7 +3,7 @@
 
 <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{{ page.title | default: site.title | escape }}</title>
     {% include seo.html %}
     {% include schema.html %}
@@ -169,9 +169,13 @@
 <body
     class="overflow-x-hidden selection:bg-brand-blue selection:text-white bg-white dark:bg-neutral-950 text-brand-black dark:text-white transition-colors duration-300">
 
+    <a href="#contenuto" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[70] focus:bg-white focus:text-black focus:p-3">Vai al contenuto</a>
+
     {% include antigravity_nav.html %}
 
-    {{ content }}
+    <main id="contenuto" tabindex="-1">
+        {{ content }}
+    </main>
 
     {% include antigravity_footer.html %}
 

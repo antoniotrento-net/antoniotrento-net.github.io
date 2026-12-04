@@ -15,7 +15,7 @@
   fallback_posts=older_posts | concat: newer_posts %} {% assign fallback_posts=fallback_posts | reject: "url" ,
   current_url %} {% assign related_posts=fallback_posts | slice: 0, 3 %} {% endif %} {% if related_posts.size> 0 %}
   <div class="related-posts mt-12">
-    <h3 class="text-2xl font-bold mb-8">Potrebbe interessarti anche...</h3>
+    <h2 class="text-2xl font-bold mb-8">Potrebbe interessarti anche...</h2>
     <div class="grid md:grid-cols-3 gap-8">
       {% for post in related_posts %}
       <div
@@ -28,7 +28,7 @@
         </div>
         {% endif %}
         <div class="p-6">
-          <h5 class="text-xl font-bold mb-3 group-hover:text-brand-blue transition-colors">{{ post.title }}</h5>
+          <h3 class="text-xl font-bold mb-3 group-hover:text-brand-blue transition-colors">{{ post.title }}</h3>
           <p class="text-gray-500 dark:text-gray-400 mb-4 text-sm line-clamp-3">{{ post.excerpt | strip_html |
             truncatewords: 15 }}</p>
           <a href="{{ post.url | relative_url }}"

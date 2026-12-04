@@ -91,6 +91,14 @@ Altri lavori su integrazione Salesforce, reverse engineering Oracle, generazione
 
 L'[inventario degli URL legacy](_docs/archivio-legacy-inventario.csv) riporta i permalink effettivi, i riferimenti interni rilevati nell'HTML generato e le possibili destinazioni da verificare. I campi di Search Console si compilano dall'export delle pagine e dei link esterni prima di decidere le migrazioni e le rimozioni.
 
+## Struttura Jekyll
+
+- [`_config.yml`](_config.yml) contiene dati globali, collezione portfolio e paginazione dell'archivio.
+- [`_layouts/default.html`](_layouts/default.html) assembla pagina, navigazione e footer. Il layout portfolio e il layout articolo ereditano da qui.
+- [`_includes/seo.html`](_includes/seo.html) genera i metadati dal front matter. [`_includes/schema.html`](_includes/schema.html) genera i dati strutturati.
+- [`_layouts/redirect.html`](_layouts/redirect.html) usa la destinazione `redirect_to` dichiarata dalle pagine alias.
+- [`sitemap.xml`](sitemap.xml) filtra le pagine e la collezione portfolio. Gli articoli legacy sono in `_posts/` e la paginazione parte da [`blog/index.html`](blog/index.html).
+
 ---
 
 ## Scrittura

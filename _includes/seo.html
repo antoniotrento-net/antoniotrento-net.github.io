@@ -7,6 +7,13 @@
   {%- assign seo_robots = seo_robots | default: 'noindex, follow' -%}
 {%- endif -%}
 {%- assign seo_description = page.description | default: site.description | escape -%}
+{%- assign seo_image = page.og_image | default: site.og_image -%}
+{%- assign image_root = seo_image | slice: 0, 1 -%}
+{%- assign image_directory = seo_image | slice: 0, 7 -%}
+{%- unless image_root == '/' or image_directory == 'assets/' or seo_image contains '://' -%}
+  {%- assign seo_image = seo_image | prepend: '/assets/images/' -%}
+{%- endunless -%}
+{%- assign seo_image_url = seo_image | absolute_url -%}
 <meta name="description" content="{{ seo_description }}">
 <meta name="author" content="{{ page.author | default: site.author.name | escape }}">
 {%- if seo_robots %}
@@ -16,10 +23,10 @@
 <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
 <meta property="og:description" content="{{ seo_description }}">
 <meta property="og:url" content="{{ page.url | absolute_url }}">
-<meta property="og:image" content="{{ page.og_image | default: site.og_image | prepend: '/assets/images/' | prepend: site.url }}">
+<meta property="og:image" content="{{ seo_image_url }}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="{{ page.locale | default: site.locale }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ page.title | default: site.title | escape }}">
 <meta name="twitter:description" content="{{ seo_description }}">
-<meta name="twitter:image" content="{{ page.og_image | default: site.og_image | prepend: '/assets/images/' | prepend: site.url }}">
+<meta name="twitter:image" content="{{ seo_image_url }}">
