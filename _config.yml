@@ -22,6 +22,11 @@ title: "Antonio Trento"
 description: "Integrazione Sistemi, intelligenza artificiale, Automazione – Soluzioni IT su Misura"
 baseurl: ""
 url: "https://antoniotrento.net"
+locale: it_IT
+job_title: "System Architect & AI Integrator"
+development_since: 2024
+published_projects: 20
+contact_form: "https://forms.gle/umf4DVQuoTPkdhnF7"
 
 author:
   name: "Antonio Trento"
@@ -30,7 +35,7 @@ author:
 
 
 # la immagine di anteprima link per i social media
-og_image: "og-image/default-og-image.jpg"
+og_image: "og-images/default-og-image.jpg"
 
 collections:
   portfolio:
@@ -61,7 +66,7 @@ navigation:
   - title: "Biografia"
     url: "/biografia/"
   - title: "Contatti"
-    url: "https://forms.gle/umf4DVQuoTPkdhnF7"
+    url: "/contatti/"
 
 faq:
   - question: "Quali servizi offri in ambito integrazione sistemi?"
@@ -83,13 +88,14 @@ faq:
   - question: "Come gestite la parte database?"
     answer: "Progetto e ottimizzo database MySQL e PostgreSQL, curando schema design, query performance e backup automatizzati per massima sicurezza e velocità."
   - question: "Come posso richiedere un preventivo o una consulenza?"
-    answer: "Contattami tramite il form <a href=\"/contatti\" class=\"text-black\">qui</a> o scrivi a <strong>info@antoniotrento.it</strong> per una consulenza gratuita e un’offerta personalizzata."
+    answer: "Scrivi a <strong>info@antoniotrento.net</strong> o usa il modulo dalla <a href=\"/contatti/\">pagina Contatti</a> per una consulenza gratuita e un’offerta personalizzata."
 
 social:
   instagram: "https://www.instagram.com/antoniotrento"
   facebook: "https://www.facebook.com/antoniotrento"
-  twitter: "https://twitter.com/antoniotrento"
+  twitter: "https://x.com/lantoniotrento"
   linkedin: "https://www.linkedin.com/in/antoniotrento"
+  github: "https://github.com/antoniotrento"
 
 permalink: "/:categories/:title/"
 markdown: kramdown

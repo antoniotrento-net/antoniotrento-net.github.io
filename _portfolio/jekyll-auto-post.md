@@ -2,7 +2,7 @@
 layout: portfolio
 title: "Jekyll Auto Post – Workflow AI per Generazione e Pubblicazione Automatica"
 date: 2025-07-19
-description: "Sistema automatico che genera e pubblica articoli in un sito Jekyll partendo da un CSV, con contenuti scritti da AI e commit su GitHub, integrato con automazioni n8n."
+description: "Workflow n8n che genera articoli da un CSV e li pubblica su un sito Jekyll tramite commit su GitHub."
 image: "/assets/images/portfolio/jekyll-auto-post/jekyll-auto-post.jpg"
 image-header: "/assets/images/portfolio/jekyll-auto-post/jekyll-auto-post.jpg"
 image-paint: "/assets/images/portfolio/jekyll-auto-post/jekyll-auto-post.jpg"

@@ -1,8 +1,9 @@
 ---
 layout: portfolio
 title: "Kinetic Core"
+heading: "Kinetic Core – Integrazioni Salesforce in Python"
 date: 2025-12-05
-description: "Kinetic Core è una libreria Python production-ready pensata per rendere semplici e affidabili l’integrazione, il sync dati e le operazioni ETL verso Salesforce, con autenticazione sicura, client ad alto livello, mapping flessibile e pipeline dichiarative."
+description: "Libreria Python per integrazioni ed ETL con Salesforce. Offre autenticazione, mappatura dei campi e pipeline dichiarative."
 image: "/assets/images/portfolio/kinetic-core/kinetic-core.jpg"
 image-header: "/assets/images/portfolio/kinetic-core/kinetic-core.jpg"
 image-paint: "/assets/images/portfolio/kinetic-core/kinetic-core.jpg"

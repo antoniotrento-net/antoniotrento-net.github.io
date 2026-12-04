@@ -1,8 +1,9 @@
 ---
 layout: portfolio
 title: "SP500 AI Bubble Monitor"
+heading: "SP500 AI Bubble Monitor – Indicatori di fragilità dell’S&P 500"
 date: 2026-08-16
-description: "Monitor di fragilità vs innesco per il mercato azionario USA in regime di bolla AI. Non predice il giorno del crollo: misura quanto è carica la molla (valutazioni, leva, concentrazione) e se lo scatto tipico — credito, Fed, utili Mag7 — è ancora spento."
+description: "Monitor dell’S&P 500 che segue valutazioni, leva, credito e volatilità per distinguere fragilità di mercato e possibili inneschi."
 image: "/assets/images/portfolio/sp500-ai-bubble-monitor/sp500-ai-bubble-index.jpg"
 image-header: "/assets/images/portfolio/sp500-ai-bubble-monitor/sp500-ai-bubble-cover.jpg"
 image-paint: "/assets/images/portfolio/sp500-ai-bubble-monitor/sp500-ai-bubble-cover.jpg"

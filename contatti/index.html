@@ -1,17 +1,30 @@
 ---
-layout: none
+layout: default
+title: "Contatti – Antonio Trento"
+description: "Contatta Antonio Trento per progetti di integrazione, automazione e AI. Email, LinkedIn e modulo per raccontare il tuo progetto."
 permalink: /contatti/
 ---
 
-<!DOCTYPE html>
-<html lang="it">
-  <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="refresh" content="0; url=https://forms.gle/umf4DVQuoTPkdhnF7">
-    <title>Reindirizzamento a Google Form</title>
-  </head>
-  <body>
-    <p>Stai venendo reindirizzato al modulo di contatto…</p>
-    <p><a href="https://forms.gle/umf4DVQuoTPkdhnF7">Clicca qui se non vieni reindirizzato automaticamente</a>.</p>
-  </body>
-</html>
+<main class="px-6 pt-32 pb-24 md:pt-40">
+  <div class="max-w-3xl mx-auto">
+    <h1 class="text-4xl md:text-6xl font-black tracking-tight mb-6">Contatti</h1>
+    <p class="text-lg text-gray-600 dark:text-gray-300 mb-10">
+      Lavoro dall’Italia su progetti di integrazione, automazione e AI per aziende e team.
+    </p>
+
+    <h2 class="text-2xl font-bold mb-3">Cosa scrivere nel primo messaggio</h2>
+    <p class="text-gray-600 dark:text-gray-300 mb-8">
+      Raccontami quale processo vuoi migliorare, quali strumenti usi oggi e che risultato ti aspetti.
+      Se hai una scadenza, indicamela.
+    </p>
+
+    <ul class="flex flex-wrap gap-4">
+      <li><a class="inline-flex px-5 py-3 rounded-pill bg-brand-black text-white dark:bg-white dark:text-brand-black font-bold"
+             href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></li>
+      <li><a class="inline-flex px-5 py-3 rounded-pill border border-gray-300 dark:border-gray-600 font-bold"
+             href="{{ site.social.linkedin }}">LinkedIn</a></li>
+      <li><a class="inline-flex px-5 py-3 rounded-pill border border-gray-300 dark:border-gray-600 font-bold"
+             href="{{ site.contact_form }}">Apri il modulo di contatto</a></li>
+    </ul>
+  </div>
+</main>

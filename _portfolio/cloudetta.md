@@ -1,8 +1,9 @@
 ---
 layout: portfolio
 title: "Cloudetta"
+heading: "Cloudetta – Stack self-hosted per le PMI"
 date: 2025-10-05
-description: "Cloudetta è un ecosistema digitale open-source e sovrano per PMI. Integra ERP, marketing, BI, e collaborazione in uno stack Docker unificato, per un controllo totale dei dati e dei processi aziendali."
+description: "Stack Docker open source per PMI che riunisce ERP, marketing, business intelligence e collaborazione in un ambiente self-hosted."
 image: "/assets/images/portfolio/cloudetta/cloudetta.jpg"
 image-header: "/assets/images/portfolio/cloudetta/cloudetta.jpg"
 image-paint: "/assets/images/portfolio/cloudetta/cloudetta.jpg"

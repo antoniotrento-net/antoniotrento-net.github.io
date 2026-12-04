@@ -2,7 +2,7 @@
 layout: portfolio
 title: "Churn Rate Calculator – Analisi e Predizione dell’Abbandono Clienti"
 date: 2025-08-10
-description: "Dal calcolo statistico di base a un sistema predittivo di AI: uno strumento completo per comprendere, analizzare e prevenire il churn nel settore energia e gas."
+description: "Strumento per analizzare e prevedere l’abbandono dei clienti nel settore energia e gas, con indicatori statistici e modelli predittivi."
 image: "/assets/images/portfolio/churn-rate/churn-rate.jpg"
 image-header: "/assets/images/portfolio/churn-rate/churn-rate.jpg"
 image-paint: "/assets/images/portfolio/churn-rate/churn-rate.jpg"

@@ -2,7 +2,7 @@
 layout: portfolio
 title: "Shotloom – Montaggio Multicam AI Locale"
 date: 2026-08-06
-description: "NLE locale per footage multicam: 2–4 camere in input, sync e rough cut AI, sottotitoli ed export multi-piattaforma senza upload cloud. Docker oggi; Electron e taglio documentaristico in roadmap."
+description: "Editor video locale per sincronizzare riprese multicamera, creare un primo montaggio con AI e generare sottotitoli."
 image: "/assets/images/portfolio/shotloom/shotloom-cover.jpg"
 image-header: "/assets/images/portfolio/shotloom/shotloom-cover.jpg"
 image-paint: "/assets/images/portfolio/shotloom/shotloom-cover.jpg"

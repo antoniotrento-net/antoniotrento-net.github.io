@@ -4,8 +4,9 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
-    <title>{{ page.title | default: site.title }}</title>
+    <title>{{ page.title | default: site.title | escape }}</title>
     {% include seo.html %}
+    {% include schema.html %}
     <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
     <script>
         tailwind.config = {

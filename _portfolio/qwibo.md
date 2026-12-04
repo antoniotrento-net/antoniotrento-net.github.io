@@ -2,7 +2,12 @@
 layout: portfolio
 title: "Qwibo – Trascrizione Audio e Video Offline per Windows"
 date: 2026-07-04
-description: "App desktop Windows per trascrivere riunioni, podcast, interviste e lezioni in testo e sottotitoli SRT sul proprio PC. Installer Electron retail, ASR NeMo Parakeet, riassunti LLM opzionali. Privato, gratuito per uso personale."
+description: "App desktop per Windows che trascrive audio e video offline e crea sottotitoli SRT. Gratis per uso personale, con riassunti AI opzionali."
+software:
+  name: Qwibo
+  category: MultimediaApplication
+  operating_system: Windows
+  url: https://qwibo.github.io/
 image: "/assets/images/portfolio/qwibo/qwibo-cover.jpg"
 image-header: "/assets/images/portfolio/qwibo/qwibo-cover.jpg"
 image-paint: "/assets/images/portfolio/qwibo/qwibo-cover.jpg"

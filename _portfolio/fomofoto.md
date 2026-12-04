@@ -1,6 +1,7 @@
 ---
 layout: portfolio
 title: "Fomofoto"
+heading: "Fomofoto – Portfolio fotografico in AMP"
 date: 2025-07-19
 description: "Sito portfolio AMP fotografico sviluppato da Antonio Trento"
 image: "/assets/images/portfolio/fomofoto/fomofoto.jpg"

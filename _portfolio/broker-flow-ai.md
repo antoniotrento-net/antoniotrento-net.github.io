@@ -2,7 +2,7 @@
 layout: portfolio
 title: "BrokerFlow AI - Deep Dive Architettonico"
 date: 2025-09-20
-description: "Un'analisi approfondita di BrokerFlow AI, un progetto dimostrativo che esplora architetture software complesse, intelligenza artificiale e automazione end-to-end nel settore assicurativo."
+description: "Caso di studio su BrokerFlow AI, un progetto dimostrativo di intelligenza artificiale e automazione per i flussi assicurativi."
 image: "/assets/images/portfolio/broker-flow-ai/broker-flow-ai.jpg"
 image-header:
 image-paint: "/assets/images/portfolio/broker-flow-ai/broker-flow-ai.jpg"

@@ -1,8 +1,9 @@
 ---
 layout: portfolio
 title: "Telario — aprire i mockup, riprendere il lavoro"
+heading: "Telario – Editor per mockup Balsamiq"
 date: 2026-10-25
-description: "Editor per file Balsamiq .bmpr: React, TypeScript, SQLite e WebAssembly nel browser, prova online senza login e uso locale con Docker. Applicazione Electron pianificata per una futura evoluzione."
+description: "Editor per mockup Balsamiq in formato .bmpr. Si prova nel browser senza login e si può usare in locale con Docker."
 image: "/assets/images/portfolio/telario/telario-index.jpg"
 image-header: "/assets/images/portfolio/telario/telario-cover.jpg"
 image-paint: "/assets/images/portfolio/telario/telario-cover.jpg"
@@ -10,7 +11,7 @@ og_image: "og/telario.jpg"
 tags: [React, TypeScript, WebAssembly, SQLite, Docker, SVG, Wireframe, Product Engineering]
 ---
 
-# Telario: il mockup c’è, il PNG no, la licenza neanche
+## Il mockup c’è, il PNG no, la licenza neanche
 
 **Telario è un editor indipendente per aprire, esplorare e modificare file `.bmpr` nel browser.** Nasce da un problema molto concreto del mio lavoro: il mio capo prepara i mockup con Balsamiq, io devo svilupparli, ma non ho a disposizione la stessa licenza. Quando arriva soltanto il progetto e manca l’esportazione in immagine, il lavoro si ferma su una domanda apparentemente piccola: come leggo quello che devo realizzare?
 

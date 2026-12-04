@@ -1,8 +1,9 @@
 ---
 layout: portfolio
 title: "Inbox Brain"
+heading: "Inbox Brain – Classificazione e analisi delle email"
 date: 2025-10-23
-description: "Inbox Brain è un motore open-source che legge le email via IMAP, le normalizza, le classifica con AI e rende tutto interrogabile via API e SQL. Perfetto per cruscotti, automazioni e workflow data-driven."
+description: "Motore open source che legge le email via IMAP, le classifica con AI e rende i risultati consultabili tramite API e SQL."
 image: "/assets/images/portfolio/inbox-brain/inbox-brain.jpg"
 image-header: "/assets/images/portfolio/inbox-brain/inbox-brain.jpg"
 image-paint: "/assets/images/portfolio/inbox-brain/inbox-brain.jpg"

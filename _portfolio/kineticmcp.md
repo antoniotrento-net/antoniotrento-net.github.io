@@ -2,7 +2,7 @@
 layout: portfolio
 title: "KineticMCP: Building the first AI Operating System for Salesforce"
 date: 2025-12-29
-description: "Un'architettura agentica self-hosted che trasforma Salesforce da semplice database in un Sistema d'Azione autonomo. Costruito su Model Context Protocol (MCP), Docker e Python per portare l'orchestrazione cognitiva nel cuore delle Enterprise."
+description: "Server MCP self-hosted per collegare agenti AI a Salesforce e orchestrare flussi di lavoro con Python e Docker."
 image: "/assets/images/portfolio/kineticmcp/kineticmcp.jpg"
 image-header: "/assets/images/portfolio/kineticmcp/kineticmcp.jpg"
 image-paint: "/assets/images/portfolio/kineticmcp/kineticmcp.jpg"

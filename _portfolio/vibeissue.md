@@ -2,7 +2,12 @@
 layout: portfolio
 title: "Vibeissue – GitHub Issues dagli Agenti AI"
 date: 2026-07-05
-description: "Open source su PyPI (pip install vibeissue): collega agenti AI a GitHub Issues. Windows, macOS e Linux. Zero gh CLI, zero PowerShell — il backlog vive sul tracker ufficiale, non sepolto in chat."
+description: "CLI open source che collega gli agenti AI a GitHub Issues su Windows, macOS e Linux. Disponibile su PyPI con pip install vibeissue."
+software:
+  name: Vibeissue
+  category: DeveloperApplication
+  operating_system: Windows, macOS, Linux
+  url: https://pypi.org/project/vibeissue/
 image: "/assets/images/portfolio/vibeissue/vibeissue-cover.jpg"
 image-header: "/assets/images/portfolio/vibeissue/vibeissue-cover.jpg"
 image-paint: "/assets/images/portfolio/vibeissue/vibeissue-cover.jpg"

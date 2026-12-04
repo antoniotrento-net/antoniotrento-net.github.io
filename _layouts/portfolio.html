@@ -4,6 +4,9 @@ layout: default
 
 <article class="py-32 px-6 bg-white dark:bg-neutral-950 transition-colors min-h-screen">
   <div class="max-w-4xl mx-auto">
+    <header class="mb-10">
+      <h1 class="text-4xl md:text-5xl font-black tracking-tight leading-tight">{{ page.heading | default: page.title | escape }}</h1>
+    </header>
     {% if page.image %}
     <div class="mb-12 rounded-2xl overflow-hidden shadow-lg reveal delay-100">
       <img src="{{ page.image-paint | default: page.image }}" alt="{{ page.title }}" class="w-full h-auto">

@@ -1,8 +1,9 @@
 ---
 layout: portfolio
 title: "Meetly"
+heading: "Meetly – Assistente AI per pianificare appuntamenti"
 date: 2025-09-24
-description: "Meetly è un assistente AI autonomo progettato per automatizzare completamente il processo di pianificazione degli appuntamenti, integrandosi con sistemi esterni e gestendo conversazioni complesse."
+description: "Assistente AI per pianificare appuntamenti, coordinare le disponibilità e integrarsi con calendari e sistemi esterni."
 image: "/assets/images/portfolio/meetly/meetly.jpg"
 image-header: "/assets/images/portfolio/meetly/meetly.jpg"
 image-paint: "/assets/images/portfolio/meetly/meetly.jpg"

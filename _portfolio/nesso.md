@@ -1,6 +1,7 @@
 ---
 layout: portfolio
 title: "Nesso"
+heading: "Nesso: collegare EspoCRM ai sistemi aziendali"
 date: 2026-10-23
 description: "Integrazione tra EspoCRM e sistemi aziendali: un motore Python per configurare trasferimenti, regole sui campi e controlli prima degli aggiornamenti."
 image: "/assets/images/portfolio/nesso/nesso.jpg"
@@ -9,8 +10,6 @@ image-paint: "/assets/images/portfolio/nesso/nesso.jpg"
 og_image: "og/nesso.jpg"
 tags: [EspoCRM, Integrazione, Python, Docker, API, Jekyll, Open Source]
 ---
-
-# Nesso: collegare EspoCRM ai sistemi aziendali
 
 **Nesso è uno strumento di integrazione che automatizza il trasferimento dei dati tra EspoCRM, gestionali, siti web e file aziendali.** Dall’interfaccia si configurano le sorgenti, si associano i campi e si verificano le modifiche prima di applicarle al CRM.
 

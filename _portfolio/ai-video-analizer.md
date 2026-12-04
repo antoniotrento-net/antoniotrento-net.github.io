@@ -1,9 +1,9 @@
 ---
 layout: portfolio
-title: "AI Report Video Analyzer"
+title: "AI Report Video Analyzer – Report da registrazioni video"
 subtitle: "Pipeline multimodale Claude Vision + Whisper per generare report strutturati da registrazioni video"
 date: 2026-03-04
-description: "Un tool Python single-file che trasforma automaticamente registrazioni video — screencast aziendali, tutorial, riunioni — in report strutturati pronti per la documentazione, l'audit di processo o la knowledge base, usando Claude Vision e Whisper AI."
+description: "Tool Python che usa Claude Vision e Whisper per trasformare registrazioni, tutorial e riunioni in report strutturati."
 image: "/assets/images/portfolio/ai-report-video-analizer/ai-report-video-analizer.jpg"
 image-header: "/assets/images/portfolio/ai-report-video-analizer/ai-report-video-analizer.jpg"
 image-paint: "/assets/images/portfolio/ai-report-video-analizer/ai-report-video-analizer.jpg"
@@ -12,8 +12,6 @@ tags: [Python, Claude API, Whisper, ffmpeg, Docker, AI, Vision, NLP]
 github: https://github.com/antonio-backend-projects/ai-report-video-analizer
 status: released
 ---
-
-# AI Report Video Analyzer
 
 > *Un tool Python single-file che trasforma automaticamente registrazioni video — screencast aziendali, tutorial, riunioni — in report strutturati pronti per la documentazione, l'audit di processo o la knowledge base, usando Claude Vision e Whisper AI.*
 

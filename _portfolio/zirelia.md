@@ -2,7 +2,7 @@
 layout: portfolio
 title: "Zirelia: Motore AI per Virtual Influencer Autonomi"
 date: 2026-01-15
-description: "Un agente AI open source che trasforma un file YAML in un virtual influencer completo: genera pensieri originali, produce immagini fotorealistiche coerenti e posta autonomamente su Instagram, facebook e threads, 24 ore su 24."
+description: "Agente AI open source che crea contenuti e immagini per un personaggio virtuale definito in YAML e li pubblica sui social."
 image: "/assets/images/portfolio/zirelia/zirelia.jpg"
 image-header: "/assets/images/portfolio/zirelia/zirelia.jpg"
 image-paint: "/assets/images/portfolio/zirelia/zirelia.jpg"

@@ -2,7 +2,7 @@
 layout: portfolio
 title: "CryptoQuantix – Quantitative Macro Trend Following Engine"
 date: 2026-06-12
-description: "Il più avanzato ecosistema di trading algoritmico open-source focalizzato sui trend macroeconomici. Include un Risk Protocol istituzionale (1.5x Gross Cap, Kill Switch), un framework proprietario di validazione Walk-Forward e un'infrastruttura containerizzata end-to-end per il trading quantitativo sui mercati crypto."
+description: "Motore open source di trading quantitativo sui mercati crypto, con segnali macro, limiti di rischio e validazione walk-forward."
 image: "/assets/images/portfolio/coinmaker/coinmaker.jpg"
 image-header: "/assets/images/portfolio/coinmaker/coinmaker.jpg"
 image-paint: "/assets/images/portfolio/coinmaker/coinmaker.jpg"

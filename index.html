@@ -14,7 +14,7 @@ automatizzati per il business del futuro."
             <div
                 class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-blue/10 dark:bg-brand-blue/20 text-brand-blue dark:text-blue-400 text-xs font-bold tracking-wide uppercase mb-8 cursor-default">
                 <span class="w-2 h-2 rounded-full bg-brand-blue animate-pulse"></span>
-                System Architect & AI Integrator
+                {{ site.job_title | escape }}
             </div>
             <h1 class="text-5xl md:text-6xl lg:text-8xl font-black tracking-tighter leading-[1.05] mb-8">
                 Costruisco <br>
@@ -25,7 +25,7 @@ automatizzati per il business del futuro."
             <p class="text-lg md:text-xl text-gray-500 dark:text-gray-400 mb-10 max-w-lg leading-relaxed font-light">
                 Non mi limito a scrivere codice. Progetto ecosistemi digitali sovrani, scalabili e potenziati
                 dall'Intelligenza Artificiale.
-                Dal 2013, trasformo la complessità in automazione.
+                Dal {{ site.development_since }} sviluppo integrazioni e automazioni per il settore energia.
             </p>
             <div class="flex flex-wrap gap-4">
                 <a href="#projects"
@@ -101,8 +101,7 @@ automatizzati per il business del futuro."
                             <div class="h-2 w-full bg-gray-100 dark:bg-white/10 rounded-full mb-8 overflow-hidden">
                                 <div class="h-full w-1/3 bg-brand-red"></div>
                             </div>
-                            <h3 class="text-3xl font-black mb-1">100%</h3>
-                            <p class="text-gray-400 text-sm">Automazione Attiva</p>
+                            <p class="text-gray-400 text-sm">Esempio di workflow</p>
                         </div>
                     </div>
                 </div>
@@ -184,7 +183,7 @@ automatizzati per il business del futuro."
         <div class="mb-20 text-center reveal">
             <span
                 class="inline-block px-4 py-1.5 rounded-full bg-brand-blue/10 dark:bg-brand-blue/20 text-brand-blue dark:text-blue-400 text-xs font-bold tracking-wide uppercase mb-6">Portfolio</span>
-            <h2 class="text-5xl md:text-6xl font-black tracking-tight mb-6">Innovazione in Produzione.</h2>
+            <h2 class="text-5xl md:text-6xl font-black tracking-tight mb-6">Progetti e casi di studio</h2>
             <p class="text-xl text-gray-500 dark:text-gray-400 max-w-2xl mx-auto">Progetti reali che dimostrano la
                 potenza dell'integrazione tra DevOps e AI.</p>
         </div>
@@ -281,26 +280,26 @@ automatizzati per il business del futuro."
             <div class="text-center group">
                 <h3
                     class="text-5xl md:text-6xl font-black mb-2 text-transparent bg-clip-text bg-gradient-to-b from-white to-gray-500 group-hover:to-white transition-all">
-                    2</h3>
-                <p class="text-gray-500 font-medium tracking-wide text-sm uppercase">Anni di sviluppo</p>
+                    {{ site.development_since }}</h3>
+                <p class="text-gray-500 font-medium tracking-wide text-sm uppercase">Inizio sviluppo</p>
             </div>
             <div class="text-center group">
                 <h3
                     class="text-5xl md:text-6xl font-black mb-2 text-transparent bg-clip-text bg-gradient-to-b from-white to-gray-500 group-hover:to-white transition-all">
-                    20</h3>
-                <p class="text-gray-500 font-medium tracking-wide text-sm uppercase">Progetti pubblicati</p>
+                    {{ site.published_projects }}</h3>
+                <p class="text-gray-500 font-medium tracking-wide text-sm uppercase"><a class="underline" href="{{ '/portfolio/' | relative_url }}">Progetti pubblicati</a></p>
             </div>
             <div class="text-center group">
                 <h3
                     class="text-5xl md:text-6xl font-black mb-2 text-transparent bg-clip-text bg-gradient-to-b from-white to-gray-500 group-hover:to-white transition-all">
-                    100%</h3>
-                <p class="text-gray-500 font-medium tracking-wide text-sm uppercase">Open Source</p>
+                    Docker</h3>
+                <p class="text-gray-500 font-medium tracking-wide text-sm uppercase">Deployment</p>
             </div>
             <div class="text-center group">
                 <h3
                     class="text-5xl md:text-6xl font-black mb-2 text-transparent bg-clip-text bg-gradient-to-b from-white to-gray-500 group-hover:to-white transition-all">
-                    24/7</h3>
-                <p class="text-gray-500 font-medium tracking-wide text-sm uppercase">Monitoraggio</p>
+                    AI</h3>
+                <p class="text-gray-500 font-medium tracking-wide text-sm uppercase">Automazione</p>
             </div>
         </div>
     </div>
@@ -574,7 +573,7 @@ automatizzati per il business del futuro."
             <p class="text-xl text-gray-500 dark:text-gray-400 mb-12">
                 Hai un progetto complesso? Cerchi un partner tecnico per scalare la tua infrastruttura?
                 <br><br>
-                Non uso form automatici. Preferisco il contatto diretto e professionale.
+                Puoi scrivermi direttamente o usare il <a href="{{ '/contatti/' | relative_url }}" class="underline">modulo di contatto</a>.
             </p>
 
             <div class="space-y-8">

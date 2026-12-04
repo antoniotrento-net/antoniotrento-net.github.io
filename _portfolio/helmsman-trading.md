@@ -1,8 +1,9 @@
 ---
 layout: portfolio
 title: "Helmsman Trading"
+heading: "Helmsman Trading – Architettura per il trading assistito da LLM"
 date: 2026-09-02
-description: "Un ecosistema completo per il trading assistito da LLM, progettato e sviluppato end-to-end: il motore MCP a 5 livelli (HelmsmanTrading), il backend SaaS License/Data API con Stripe e PostgreSQL (Helmsman-saas), il Control Panel Electron zero-knowledge (Helmsman-desktop), il sito di branding bilingue (HelmsmanTrading.github.io) e la versione open-core pianificata (helmsman-lite). Un caso di studio sulle scelte tecniche e architetturali, non un pitch di vendita."
+description: "Caso di studio su un sistema di trading assistito da LLM con motore MCP, pannello Electron e API SaaS per licenze e dati."
 image: "/assets/images/portfolio/helmsman-trading/helmsman-trading.jpg"
 image-header: "/assets/images/portfolio/helmsman-trading/helmsman-trading.jpg"
 image-paint: "/assets/images/portfolio/helmsman-trading/helmsman-trading.jpg"

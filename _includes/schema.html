@@ -1,0 +1,57 @@
+{%- assign home_url = '/' | absolute_url -%}
+{%- assign person_id = home_url | append: '#antonio' -%}
+{% if page.url == '/' or page.url == '/biografia/' %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": {{ person_id | jsonify }},
+      "name": {{ site.author.name | jsonify }},
+      "url": {{ home_url | jsonify }},
+      "image": {{ '/assets/images/index/hero-bg-antonio-trento-mobile.jpg' | absolute_url | jsonify }},
+      "jobTitle": {{ site.job_title | jsonify }},
+      "description": {{ site.author.bio | jsonify }},
+      "email": {{ site.author.email | jsonify }},
+      "knowsAbout": ["Integrazione ERP e CRM", "Automazione dei processi", "Agenti AI", "Model Context Protocol", "Estrazione dati da documenti", "Python", "n8n", "Salesforce"],
+      "sameAs": [
+        {{ site.social.linkedin | jsonify }},
+        {{ site.social.github | jsonify }},
+        {{ site.social.twitter | jsonify }}
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": {{ home_url | append: '#servizi' | jsonify }},
+      "name": "Integrazione sistemi e automazione AI",
+      "url": {{ '/#services' | absolute_url | jsonify }},
+      "provider": { "@id": {{ person_id | jsonify }} },
+      "areaServed": { "@type": "Country", "name": "Italia" },
+      "serviceType": ["Integrazione ERP, CRM e database", "Automazione workflow", "Sviluppo agenti AI", "Estrazione dati da documenti", "Applicazioni web su misura"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": {{ home_url | append: '#sito' | jsonify }},
+      "url": {{ home_url | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "inLanguage": "it-IT",
+      "publisher": { "@id": {{ person_id | jsonify }} }
+    }
+  ]
+}
+</script>
+{% elsif page.software %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": {{ page.software.name | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "applicationCategory": {{ page.software.category | jsonify }},
+  "operatingSystem": {{ page.software.operating_system | jsonify }},
+  "url": {{ page.software.url | jsonify }},
+  "mainEntityOfPage": {{ page.url | absolute_url | jsonify }}
+}
+</script>
+{% endif %}

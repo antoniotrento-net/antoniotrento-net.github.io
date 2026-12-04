@@ -2,7 +2,12 @@
 layout: portfolio
 title: "DataUnchain – AI Privata per l'Estrazione Dati Aziendali"
 date: 2026-03-12
-description: "Motore di estrazione dati da documenti aziendali (fatture, DDT, contratti, buste paga) con AI Vision 100% offline. 95.5% di accuratezza su 219 documenti reali, $0.002/documento, senza cloud."
+description: "Estrazione locale di dati da DDT, fatture e altri documenti aziendali. Benchmark: 95,5% di accuratezza su 219 documenti sintetici."
+software:
+  name: DataUnchain
+  category: BusinessApplication
+  operating_system: Linux
+  url: https://dataunchain.com/
 image: "/assets/images/portfolio/dataunchain/dataunchain-cover.jpg"
 image-header: "/assets/images/portfolio/dataunchain/dataunchain-cover.jpg"
 image-paint: "/assets/images/portfolio/dataunchain/dataunchain-cover.jpg"

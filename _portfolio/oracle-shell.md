@@ -2,7 +2,7 @@
 layout: portfolio
 title: "oracle-shell – Reverse engineering per DB Oracle"
 date: 2025-08-19
-description: "Shell interattiva per esplorare e fare reverse engineering su database Oracle: REPL, comandi meta, ricerca colonne (es. IBAN), esecuzione batch e config via .env"
+description: "Shell interattiva per esplorare database Oracle, con comandi REPL, ricerca delle colonne e modalità batch."
 image: "/assets/images/portfolio/oracle-shell/oracle-shell.jpg"
 image-header: "/assets/images/portfolio/oracle-shell/oracle-shell.jpg"
 image-paint: "/assets/images/portfolio/oracle-shell/oracle-shell.jpg"
