@@ -1,9 +1,5 @@
-{%- comment -%}
-  Archivio blog 2025–2026: noindex, follow. I post restano online, escono dai risultati.
-  Non Disallow in robots.txt: Google deve poter rileggere il noindex.
-{%- endcomment -%}
 {%- assign seo_robots = page.robots -%}
-{%- if page.layout == 'post' or page.url == '/blog/' or page.url == '/blog' or page.url contains '/blog/page' -%}
+{%- if page.layout == 'post' -%}
   {%- assign seo_robots = seo_robots | default: 'noindex, follow' -%}
 {%- endif -%}
 {%- assign seo_description = page.description | default: site.description | escape -%}

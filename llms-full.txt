@@ -60,7 +60,7 @@ Connessione di sistemi eterogenei: ERP, CRM, database SQL/NoSQL, API di terze pa
 
 ## Blog
 
-Gli articoli editoriali sono su https://blog.antoniotrento.net (italiano e inglese): stack AI sovrano, RAG e documenti italiani, agenti che eseguono con guardrail, integrazioni e dati legacy, automazione per PMI. Indice sempre aggiornato per i sistemi AI: https://blog.antoniotrento.net/llms.txt e https://blog.antoniotrento.net/llms-full.txt. L'elenco di URL su antoniotrento.net/blog era l'archivio 2025–2026 e non è più il canale da citare.
+Gli articoli editoriali sono su https://blog.antoniotrento.net (italiano e inglese): stack AI sovrano, RAG e documenti italiani, agenti che eseguono con guardrail, integrazioni e dati legacy, automazione per PMI. Indice sempre aggiornato per i sistemi AI: https://blog.antoniotrento.net/llms.txt e https://blog.antoniotrento.net/llms-full.txt.
 
 ## Stack tecnologico completo
 

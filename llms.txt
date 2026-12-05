@@ -34,7 +34,7 @@ Ultimo aggiornamento: {{ site.time | date: "%Y-%m-%d" }} · Sito: {{ site.url }}
 
 ## Blog
 
-Gli articoli editoriali vivono su https://blog.antoniotrento.net (italiano e inglese): stack AI sovrano, RAG e documenti, agenti che eseguono, integrazioni e dati, automazione per PMI. L'indice completo e sempre aggiornato per i sistemi AI è a https://blog.antoniotrento.net/llms.txt (e https://blog.antoniotrento.net/llms-full.txt). L'archivio 2025–2026 ospitato su antoniotrento.net/blog non è più il canale editoriale da citare.
+Gli articoli editoriali vivono su https://blog.antoniotrento.net (italiano e inglese): stack AI sovrano, RAG e documenti, agenti che eseguono, integrazioni e dati, automazione per PMI. L'indice completo e sempre aggiornato per i sistemi AI è a https://blog.antoniotrento.net/llms.txt (e https://blog.antoniotrento.net/llms-full.txt).
 
 ## Stack tecnologico
 

@@ -89,21 +89,21 @@ Altri lavori su integrazione Salesforce, reverse engineering Oracle, generazione
 
 ## Archivio articoli
 
-L'[inventario degli URL legacy](_docs/archivio-legacy-inventario.csv) riporta i permalink effettivi, i riferimenti interni rilevati nell'HTML generato e le possibili destinazioni da verificare. I campi di Search Console si compilano dall'export delle pagine e dei link esterni prima di decidere le migrazioni e le rimozioni.
+Il 5 dicembre 2026 sono stati ritirati i 255 articoli legacy, l'indice `/blog/` e la sua paginazione. Gli URL ritirati devono rispondere con HTTP 404. L'[inventario degli URL legacy](_docs/archivio-legacy-inventario.csv) conserva la situazione prima del ritiro, incluse le ipotesi di migrazione poi scartate. Il branch `backup/pre-ritiro-legacy-20261205` conserva i sorgenti.
 
 ## Struttura Jekyll
 
-- [`_config.yml`](_config.yml) contiene dati globali, collezione portfolio e paginazione dell'archivio.
+- [`_config.yml`](_config.yml) contiene dati globali e configurazione della collezione portfolio.
 - [`_layouts/default.html`](_layouts/default.html) assembla pagina, navigazione e footer. Il layout portfolio e il layout articolo ereditano da qui.
 - [`_includes/seo.html`](_includes/seo.html) genera i metadati dal front matter. [`_includes/schema.html`](_includes/schema.html) genera i dati strutturati.
 - [`_layouts/redirect.html`](_layouts/redirect.html) usa la destinazione `redirect_to` dichiarata dalle pagine alias.
-- [`sitemap.xml`](sitemap.xml) filtra le pagine e la collezione portfolio. Gli articoli legacy sono in `_posts/` e la paginazione parte da [`blog/index.html`](blog/index.html).
+- [`sitemap.xml`](sitemap.xml) filtra le pagine e la collezione portfolio.
 
 ---
 
 ## Scrittura
 
-Su [antoniotrento.net/blog](https://antoniotrento.net/blog/) pubblico note su agenti AI, automazione, MLOps, integrazione sistemi e uso concreto dell’intelligenza artificiale in azienda: non tutorial astratti, pezzi pensati per chi deve far girare qualcosa lunedì mattina.
+Sul [blog](https://blog.antoniotrento.net/it/) pubblico note su agenti AI, automazione, MLOps, integrazione sistemi e uso concreto dell’intelligenza artificiale in azienda.
 
 ---
 

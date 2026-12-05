@@ -13,7 +13,7 @@ sitemap: false
 
     <item>
       <title>Il blog si è spostato</title>
-      <description>Gli articoli nuovi sono su https://blog.antoniotrento.net/it/. Questo feed non elenca più l’archivio 2025–2026.</description>
+      <description>Gli articoli sono pubblicati su https://blog.antoniotrento.net/it/.</description>
       <pubDate>{{ site.time | date_to_rfc822 }}</pubDate>
       <link>https://blog.antoniotrento.net/it/</link>
       <guid>https://blog.antoniotrento.net/it/</guid>
