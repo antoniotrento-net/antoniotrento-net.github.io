@@ -99,6 +99,14 @@ Il 5 dicembre 2026 sono stati ritirati i 255 articoli legacy, l'indice `/blog/` 
 - [`_layouts/redirect.html`](_layouts/redirect.html) usa la destinazione `redirect_to` dichiarata dalle pagine alias.
 - [`sitemap.xml`](sitemap.xml) filtra le pagine e la collezione portfolio.
 
+### SEO dei siti di progetto
+
+Per i nuovi siti Jekyll bilingui del portfolio, usare come riferimento la struttura di [Helmsman](https://github.com/HelmsmanTrading/HelmsmanTrading.github.io) e il suo [include SEO](https://github.com/HelmsmanTrading/HelmsmanTrading.github.io/blob/main/_includes/seo.html).
+
+- Richiamare `_includes/seo.html` una sola volta nel `<head>` del layout. Tenere il JSON-LD in `_includes/schema.html` e configurare titolo, dominio, autore e immagine social per il singolo progetto.
+- Aggiungere `lang` e `alt` nel front matter delle traduzioni. La relazione deve essere reciproca. Usare `x-default` quando la radice è un selettore lingua.
+- Verificare sulla build di produzione canonical, immagini social, sitemap e link tra traduzioni. Escludere le pagine 404 e i redirect dalla sitemap.
+
 ---
 
 ## Scrittura
