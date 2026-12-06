@@ -9,10 +9,10 @@ software:
   category: BusinessApplication
   operating_system: "Web, Telegram"
   url: https://risovia.github.io/it/
-image: "/assets/images/portfolio/risovia/risovia-index.jpg"
-image-header: "/assets/images/portfolio/risovia/risovia-cover.jpg"
-image-paint: "/assets/images/portfolio/risovia/risovia-cover.jpg"
-og_image: "og/risovia.jpg"
+image: "/assets/images/portfolio/risovia/risovia-index-vermiglio.jpg"
+image-header: "/assets/images/portfolio/risovia/risovia-cover-vermiglio.jpg"
+image-paint: "/assets/images/portfolio/risovia/risovia-cover-vermiglio.jpg"
+og_image: "og/risovia-vermiglio.jpg"
 tags: [AI, RAG, Python, FastAPI, PostgreSQL, Docker, Telegram]
 ---
 
